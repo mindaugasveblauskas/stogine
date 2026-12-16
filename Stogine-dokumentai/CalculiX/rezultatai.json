@@ -1,0 +1,208 @@
+{
+  "sprendiklis": "CalculiX CrunchiX 2.23",
+  "modelio_parasas": "78edefb2a4cd55474d99c94bba6169909fd619f4a314492c1d3a2dc7744020b8",
+  "scenarijai": {
+    "tolygus": {
+      "didziausias_poslinkis_mm": 9.668,
+      "elementas": "G08",
+      "B2_poslinkis_mm": 2.714,
+      "B3_galo_poslinkis_mm": 3.656,
+      "B4_poslinkis_mm": 9.38,
+      "apkrova_G_S_kN": 132.232,
+      "vertikaliu_reakciju_suma_kN": 132.232,
+      "mediniu_elementu_lenkimas_ULS": {
+        "B2": {
+          "M_Ed_kNm": 5.46,
+          "sigma_Ed_MPa": 6.825,
+          "medienos_lenkimo_santykis": 0.469
+        },
+        "B3": {
+          "M_Ed_kNm": 3.066,
+          "sigma_Ed_MPa": 3.832,
+          "medienos_lenkimo_santykis": 0.263
+        },
+        "G01": {
+          "M_Ed_kNm": 0.747,
+          "sigma_Ed_MPa": 2.584,
+          "medienos_lenkimo_santykis": 0.177
+        },
+        "G02": {
+          "M_Ed_kNm": 1.074,
+          "sigma_Ed_MPa": 3.718,
+          "medienos_lenkimo_santykis": 0.255
+        },
+        "G03": {
+          "M_Ed_kNm": 1.224,
+          "sigma_Ed_MPa": 4.234,
+          "medienos_lenkimo_santykis": 0.291
+        },
+        "G04": {
+          "M_Ed_kNm": 1.557,
+          "sigma_Ed_MPa": 5.388,
+          "medienos_lenkimo_santykis": 0.37
+        },
+        "G05": {
+          "M_Ed_kNm": 2.013,
+          "sigma_Ed_MPa": 6.965,
+          "medienos_lenkimo_santykis": 0.478
+        },
+        "G06": {
+          "M_Ed_kNm": 2.388,
+          "sigma_Ed_MPa": 8.262,
+          "medienos_lenkimo_santykis": 0.567
+        },
+        "G07": {
+          "M_Ed_kNm": 2.449,
+          "sigma_Ed_MPa": 8.473,
+          "medienos_lenkimo_santykis": 0.582
+        },
+        "G08": {
+          "M_Ed_kNm": 2.311,
+          "sigma_Ed_MPa": 7.996,
+          "medienos_lenkimo_santykis": 0.549
+        },
+        "G09": {
+          "M_Ed_kNm": 2.01,
+          "sigma_Ed_MPa": 6.955,
+          "medienos_lenkimo_santykis": 0.478
+        },
+        "G10": {
+          "M_Ed_kNm": 1.67,
+          "sigma_Ed_MPa": 5.779,
+          "medienos_lenkimo_santykis": 0.397
+        },
+        "G11": {
+          "M_Ed_kNm": 1.478,
+          "sigma_Ed_MPa": 5.116,
+          "medienos_lenkimo_santykis": 0.351
+        },
+        "G12": {
+          "M_Ed_kNm": 1.476,
+          "sigma_Ed_MPa": 5.106,
+          "medienos_lenkimo_santykis": 0.351
+        },
+        "G13": {
+          "M_Ed_kNm": 1.56,
+          "sigma_Ed_MPa": 5.396,
+          "medienos_lenkimo_santykis": 0.371
+        },
+        "G14": {
+          "M_Ed_kNm": 1.526,
+          "sigma_Ed_MPa": 5.279,
+          "medienos_lenkimo_santykis": 0.363
+        },
+        "G15": {
+          "M_Ed_kNm": 1.35,
+          "sigma_Ed_MPa": 4.67,
+          "medienos_lenkimo_santykis": 0.321
+        },
+        "G16": {
+          "M_Ed_kNm": 0.758,
+          "sigma_Ed_MPa": 2.623,
+          "medienos_lenkimo_santykis": 0.18
+        }
+      }
+    },
+    "sankaupa": {
+      "didziausias_poslinkis_mm": 13.152,
+      "elementas": "G08",
+      "B2_poslinkis_mm": 3.321,
+      "B3_galo_poslinkis_mm": 9.828,
+      "B4_poslinkis_mm": 12.907,
+      "apkrova_G_S_kN": 206.632,
+      "vertikaliu_reakciju_suma_kN": 206.632,
+      "mediniu_elementu_lenkimas_ULS": {
+        "B2": {
+          "M_Ed_kNm": 9.42,
+          "sigma_Ed_MPa": 11.775,
+          "medienos_lenkimo_santykis": 0.809
+        },
+        "B3": {
+          "M_Ed_kNm": 8.668,
+          "sigma_Ed_MPa": 10.835,
+          "medienos_lenkimo_santykis": 0.744
+        },
+        "G01": {
+          "M_Ed_kNm": 0.763,
+          "sigma_Ed_MPa": 2.639,
+          "medienos_lenkimo_santykis": 0.181
+        },
+        "G02": {
+          "M_Ed_kNm": 1.114,
+          "sigma_Ed_MPa": 3.854,
+          "medienos_lenkimo_santykis": 0.265
+        },
+        "G03": {
+          "M_Ed_kNm": 1.32,
+          "sigma_Ed_MPa": 4.568,
+          "medienos_lenkimo_santykis": 0.314
+        },
+        "G04": {
+          "M_Ed_kNm": 1.727,
+          "sigma_Ed_MPa": 5.977,
+          "medienos_lenkimo_santykis": 0.41
+        },
+        "G05": {
+          "M_Ed_kNm": 2.277,
+          "sigma_Ed_MPa": 7.879,
+          "medienos_lenkimo_santykis": 0.541
+        },
+        "G06": {
+          "M_Ed_kNm": 2.76,
+          "sigma_Ed_MPa": 9.551,
+          "medienos_lenkimo_santykis": 0.656
+        },
+        "G07": {
+          "M_Ed_kNm": 2.92,
+          "sigma_Ed_MPa": 10.104,
+          "medienos_lenkimo_santykis": 0.694
+        },
+        "G08": {
+          "M_Ed_kNm": 2.928,
+          "sigma_Ed_MPa": 10.131,
+          "medienos_lenkimo_santykis": 0.696
+        },
+        "G09": {
+          "M_Ed_kNm": 2.8,
+          "sigma_Ed_MPa": 9.688,
+          "medienos_lenkimo_santykis": 0.665
+        },
+        "G10": {
+          "M_Ed_kNm": 2.548,
+          "sigma_Ed_MPa": 8.815,
+          "medienos_lenkimo_santykis": 0.605
+        },
+        "G11": {
+          "M_Ed_kNm": 2.527,
+          "sigma_Ed_MPa": 8.746,
+          "medienos_lenkimo_santykis": 0.601
+        },
+        "G12": {
+          "M_Ed_kNm": 2.863,
+          "sigma_Ed_MPa": 9.907,
+          "medienos_lenkimo_santykis": 0.68
+        },
+        "G13": {
+          "M_Ed_kNm": 3.416,
+          "sigma_Ed_MPa": 11.819,
+          "medienos_lenkimo_santykis": 0.812
+        },
+        "G14": {
+          "M_Ed_kNm": 3.827,
+          "sigma_Ed_MPa": 13.243,
+          "medienos_lenkimo_santykis": 0.91
+        },
+        "G15": {
+          "M_Ed_kNm": 3.974,
+          "sigma_Ed_MPa": 13.751,
+          "medienos_lenkimo_santykis": 0.944
+        },
+        "G16": {
+          "M_Ed_kNm": 2.585,
+          "sigma_Ed_MPa": 8.944,
+          "medienos_lenkimo_santykis": 0.614
+        }
+      }
+    }
+  }
+}

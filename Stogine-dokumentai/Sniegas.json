@@ -1,0 +1,684 @@
+{
+  "paklotas_skersiniai_danga_kN_m2": 0.2087,
+  "scenarijai": {
+    "tolygus": {
+      "sniegas_kN": 92.98,
+      "G_sumuota_kN": 39.25,
+      "B3_iskaisa_ties_atrama": {
+        "V_Ed_kN": 3.05,
+        "M_Ed_kNm": 2.86
+      },
+      "B3_galo_poslinkis_mm": 3.642,
+      "elementai": {
+        "B1": {
+          "poslinkis_mm": 6.236,
+          "M_Ed_kNm": 37.861,
+          "sigma_Ed_MPa": 32.922
+        },
+        "B4": {
+          "poslinkis_mm": 9.355,
+          "M_Ed_kNm": 56.543,
+          "sigma_Ed_MPa": 49.168
+        },
+        "B2": {
+          "poslinkis_mm": 2.669,
+          "M_Ed_kNm": 5.461,
+          "sigma_Ed_MPa": 6.826,
+          "medienos_lenkimo_santykis": 0.469,
+          "medienos_kritine_koordinate_m": 1.23,
+          "medienos_sigma_Ed_MPa": 6.826
+        },
+        "B3": {
+          "poslinkis_mm": 3.642,
+          "M_Ed_kNm": 3.058,
+          "sigma_Ed_MPa": 3.822,
+          "medienos_lenkimo_santykis": 0.263,
+          "medienos_kritine_koordinate_m": 1.83,
+          "medienos_sigma_Ed_MPa": 3.822
+        },
+        "G01": {
+          "poslinkis_mm": 0.396,
+          "M_Ed_kNm": 0.749,
+          "sigma_Ed_MPa": 2.591,
+          "medienos_lenkimo_santykis": 0.178,
+          "medienos_kritine_koordinate_m": 2.45,
+          "medienos_sigma_Ed_MPa": 2.591
+        },
+        "G02": {
+          "poslinkis_mm": 2.598,
+          "M_Ed_kNm": 1.082,
+          "sigma_Ed_MPa": 3.745,
+          "medienos_lenkimo_santykis": 0.257,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 3.745
+        },
+        "G03": {
+          "poslinkis_mm": 4.292,
+          "M_Ed_kNm": 1.234,
+          "sigma_Ed_MPa": 4.27,
+          "medienos_lenkimo_santykis": 0.293,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 4.27
+        },
+        "G04": {
+          "poslinkis_mm": 5.615,
+          "M_Ed_kNm": 1.568,
+          "sigma_Ed_MPa": 5.427,
+          "medienos_lenkimo_santykis": 0.373,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.427
+        },
+        "G05": {
+          "poslinkis_mm": 7.264,
+          "M_Ed_kNm": 2.023,
+          "sigma_Ed_MPa": 7.0,
+          "medienos_lenkimo_santykis": 0.481,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 7.0
+        },
+        "G06": {
+          "poslinkis_mm": 8.558,
+          "M_Ed_kNm": 2.393,
+          "sigma_Ed_MPa": 8.28,
+          "medienos_lenkimo_santykis": 0.569,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.28
+        },
+        "G07": {
+          "poslinkis_mm": 9.348,
+          "M_Ed_kNm": 2.458,
+          "sigma_Ed_MPa": 8.506,
+          "medienos_lenkimo_santykis": 0.584,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.506
+        },
+        "G08": {
+          "poslinkis_mm": 9.641,
+          "M_Ed_kNm": 2.319,
+          "sigma_Ed_MPa": 8.026,
+          "medienos_lenkimo_santykis": 0.551,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.026
+        },
+        "G09": {
+          "poslinkis_mm": 9.428,
+          "M_Ed_kNm": 2.02,
+          "sigma_Ed_MPa": 6.989,
+          "medienos_lenkimo_santykis": 0.48,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 6.989
+        },
+        "G10": {
+          "poslinkis_mm": 8.766,
+          "M_Ed_kNm": 1.682,
+          "sigma_Ed_MPa": 5.822,
+          "medienos_lenkimo_santykis": 0.4,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.822
+        },
+        "G11": {
+          "poslinkis_mm": 7.74,
+          "M_Ed_kNm": 1.492,
+          "sigma_Ed_MPa": 5.161,
+          "medienos_lenkimo_santykis": 0.354,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.161
+        },
+        "G12": {
+          "poslinkis_mm": 6.408,
+          "M_Ed_kNm": 1.487,
+          "sigma_Ed_MPa": 5.146,
+          "medienos_lenkimo_santykis": 0.353,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.146
+        },
+        "G13": {
+          "poslinkis_mm": 4.812,
+          "M_Ed_kNm": 1.567,
+          "sigma_Ed_MPa": 5.422,
+          "medienos_lenkimo_santykis": 0.372,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.422
+        },
+        "G14": {
+          "poslinkis_mm": 2.957,
+          "M_Ed_kNm": 1.533,
+          "sigma_Ed_MPa": 5.303,
+          "medienos_lenkimo_santykis": 0.364,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 5.303
+        },
+        "G15": {
+          "poslinkis_mm": 2.3,
+          "M_Ed_kNm": 1.355,
+          "sigma_Ed_MPa": 4.687,
+          "medienos_lenkimo_santykis": 0.322,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 4.687
+        },
+        "G16": {
+          "poslinkis_mm": 3.719,
+          "M_Ed_kNm": 0.758,
+          "sigma_Ed_MPa": 2.624,
+          "medienos_lenkimo_santykis": 0.18,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 2.624
+        }
+      },
+      "atramu_reakcijos": [
+        {
+          "sija": "B1",
+          "X_mm": 140,
+          "Y_mm": 140,
+          "SLS_kN": 12.42,
+          "ULS_kN": 17.77
+        },
+        {
+          "sija": "B1",
+          "X_mm": 8600,
+          "Y_mm": 140,
+          "SLS_kN": 13.04,
+          "ULS_kN": 18.66
+        },
+        {
+          "sija": "B4",
+          "X_mm": 140,
+          "Y_mm": 2450,
+          "SLS_kN": 21.13,
+          "ULS_kN": 30.68
+        },
+        {
+          "sija": "B4",
+          "X_mm": 8600,
+          "Y_mm": 2450,
+          "SLS_kN": 22.15,
+          "ULS_kN": 32.15
+        },
+        {
+          "sija": "B2",
+          "X_mm": 140,
+          "Y_mm": 5560,
+          "SLS_kN": 7.26,
+          "ULS_kN": 10.67
+        },
+        {
+          "sija": "B2",
+          "X_mm": 3000,
+          "Y_mm": 5560,
+          "SLS_kN": 15.11,
+          "ULS_kN": 22.18
+        },
+        {
+          "sija": "B2",
+          "X_mm": 4500,
+          "Y_mm": 5560,
+          "SLS_kN": 12.42,
+          "ULS_kN": 18.21
+        },
+        {
+          "sija": "B2",
+          "X_mm": 7360,
+          "Y_mm": 5560,
+          "SLS_kN": 13.8,
+          "ULS_kN": 20.26
+        },
+        {
+          "sija": "B2",
+          "X_mm": 8600,
+          "Y_mm": 5560,
+          "SLS_kN": 3.24,
+          "ULS_kN": 4.76
+        },
+        {
+          "sija": "B3",
+          "X_mm": 140,
+          "Y_mm": 7880,
+          "SLS_kN": 2.93,
+          "ULS_kN": 4.3
+        },
+        {
+          "sija": "B3",
+          "X_mm": 4500,
+          "Y_mm": 7880,
+          "SLS_kN": 4.45,
+          "ULS_kN": 6.54
+        },
+        {
+          "sija": "B3",
+          "X_mm": 7360,
+          "Y_mm": 7880,
+          "SLS_kN": 4.28,
+          "ULS_kN": 6.27
+        }
+      ]
+    },
+    "sankaupa": {
+      "sniegas_kN": 167.38,
+      "G_sumuota_kN": 39.25,
+      "B3_iskaisa_ties_atrama": {
+        "V_Ed_kN": 9.11,
+        "M_Ed_kNm": 8.67
+      },
+      "B3_galo_poslinkis_mm": 9.763,
+      "elementai": {
+        "B1": {
+          "poslinkis_mm": 8.102,
+          "M_Ed_kNm": 49.527,
+          "sigma_Ed_MPa": 43.067
+        },
+        "B4": {
+          "poslinkis_mm": 12.87,
+          "M_Ed_kNm": 79.791,
+          "sigma_Ed_MPa": 69.384
+        },
+        "B2": {
+          "poslinkis_mm": 3.231,
+          "M_Ed_kNm": 9.476,
+          "sigma_Ed_MPa": 11.845,
+          "medienos_lenkimo_santykis": 0.814,
+          "medienos_kritine_koordinate_m": 7.36,
+          "medienos_sigma_Ed_MPa": 11.845
+        },
+        "B3": {
+          "poslinkis_mm": 9.763,
+          "M_Ed_kNm": 8.666,
+          "sigma_Ed_MPa": 10.833,
+          "medienos_lenkimo_santykis": 0.744,
+          "medienos_kritine_koordinate_m": 7.36,
+          "medienos_sigma_Ed_MPa": 10.833
+        },
+        "G01": {
+          "poslinkis_mm": 0.517,
+          "M_Ed_kNm": 0.765,
+          "sigma_Ed_MPa": 2.646,
+          "medienos_lenkimo_santykis": 0.182,
+          "medienos_kritine_koordinate_m": 2.45,
+          "medienos_sigma_Ed_MPa": 2.646
+        },
+        "G02": {
+          "poslinkis_mm": 2.99,
+          "M_Ed_kNm": 1.122,
+          "sigma_Ed_MPa": 3.882,
+          "medienos_lenkimo_santykis": 0.267,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 3.882
+        },
+        "G03": {
+          "poslinkis_mm": 5.246,
+          "M_Ed_kNm": 1.33,
+          "sigma_Ed_MPa": 4.603,
+          "medienos_lenkimo_santykis": 0.316,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 4.603
+        },
+        "G04": {
+          "poslinkis_mm": 7.382,
+          "M_Ed_kNm": 1.739,
+          "sigma_Ed_MPa": 6.017,
+          "medienos_lenkimo_santykis": 0.413,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 6.017
+        },
+        "G05": {
+          "poslinkis_mm": 9.59,
+          "M_Ed_kNm": 2.288,
+          "sigma_Ed_MPa": 7.916,
+          "medienos_lenkimo_santykis": 0.544,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 7.916
+        },
+        "G06": {
+          "poslinkis_mm": 11.37,
+          "M_Ed_kNm": 2.767,
+          "sigma_Ed_MPa": 9.575,
+          "medienos_lenkimo_santykis": 0.658,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 9.575
+        },
+        "G07": {
+          "poslinkis_mm": 12.557,
+          "M_Ed_kNm": 2.932,
+          "sigma_Ed_MPa": 10.144,
+          "medienos_lenkimo_santykis": 0.697,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 10.144
+        },
+        "G08": {
+          "poslinkis_mm": 13.116,
+          "M_Ed_kNm": 2.939,
+          "sigma_Ed_MPa": 10.169,
+          "medienos_lenkimo_santykis": 0.698,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 10.169
+        },
+        "G09": {
+          "poslinkis_mm": 12.989,
+          "M_Ed_kNm": 2.815,
+          "sigma_Ed_MPa": 9.741,
+          "medienos_lenkimo_santykis": 0.669,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 9.741
+        },
+        "G10": {
+          "poslinkis_mm": 12.218,
+          "M_Ed_kNm": 2.57,
+          "sigma_Ed_MPa": 8.891,
+          "medienos_lenkimo_santykis": 0.611,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.891
+        },
+        "G11": {
+          "poslinkis_mm": 11.103,
+          "M_Ed_kNm": 2.552,
+          "sigma_Ed_MPa": 8.832,
+          "medienos_lenkimo_santykis": 0.607,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.832
+        },
+        "G12": {
+          "poslinkis_mm": 9.412,
+          "M_Ed_kNm": 2.887,
+          "sigma_Ed_MPa": 9.988,
+          "medienos_lenkimo_santykis": 0.686,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 9.988
+        },
+        "G13": {
+          "poslinkis_mm": 7.129,
+          "M_Ed_kNm": 3.432,
+          "sigma_Ed_MPa": 11.876,
+          "medienos_lenkimo_santykis": 0.816,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 11.876
+        },
+        "G14": {
+          "poslinkis_mm": 4.695,
+          "M_Ed_kNm": 3.844,
+          "sigma_Ed_MPa": 13.301,
+          "medienos_lenkimo_santykis": 0.914,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 13.301
+        },
+        "G15": {
+          "poslinkis_mm": 6.066,
+          "M_Ed_kNm": 3.986,
+          "sigma_Ed_MPa": 13.794,
+          "medienos_lenkimo_santykis": 0.947,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 13.794
+        },
+        "G16": {
+          "poslinkis_mm": 9.977,
+          "M_Ed_kNm": 2.587,
+          "sigma_Ed_MPa": 8.952,
+          "medienos_lenkimo_santykis": 0.615,
+          "medienos_kritine_koordinate_m": 5.56,
+          "medienos_sigma_Ed_MPa": 8.952
+        }
+      },
+      "atramu_reakcijos": [
+        {
+          "sija": "B1",
+          "X_mm": 140,
+          "Y_mm": 140,
+          "SLS_kN": 14.43,
+          "ULS_kN": 20.8
+        },
+        {
+          "sija": "B1",
+          "X_mm": 8600,
+          "Y_mm": 140,
+          "SLS_kN": 21.52,
+          "ULS_kN": 31.38
+        },
+        {
+          "sija": "B4",
+          "X_mm": 140,
+          "Y_mm": 2450,
+          "SLS_kN": 23.84,
+          "ULS_kN": 34.75
+        },
+        {
+          "sija": "B4",
+          "X_mm": 8600,
+          "Y_mm": 2450,
+          "SLS_kN": 44.19,
+          "ULS_kN": 65.22
+        },
+        {
+          "sija": "B2",
+          "X_mm": 140,
+          "Y_mm": 5560,
+          "SLS_kN": 7.49,
+          "ULS_kN": 11.0
+        },
+        {
+          "sija": "B2",
+          "X_mm": 3000,
+          "Y_mm": 5560,
+          "SLS_kN": 14.5,
+          "ULS_kN": 21.26
+        },
+        {
+          "sija": "B2",
+          "X_mm": 4500,
+          "Y_mm": 5560,
+          "SLS_kN": 19.44,
+          "ULS_kN": 28.75
+        },
+        {
+          "sija": "B2",
+          "X_mm": 7360,
+          "Y_mm": 5560,
+          "SLS_kN": 29.22,
+          "ULS_kN": 43.39
+        },
+        {
+          "sija": "B2",
+          "X_mm": 8600,
+          "Y_mm": 5560,
+          "SLS_kN": 12.67,
+          "ULS_kN": 18.89
+        },
+        {
+          "sija": "B3",
+          "X_mm": 140,
+          "Y_mm": 7880,
+          "SLS_kN": 2.88,
+          "ULS_kN": 4.21
+        },
+        {
+          "sija": "B3",
+          "X_mm": 4500,
+          "Y_mm": 7880,
+          "SLS_kN": 3.89,
+          "ULS_kN": 5.7
+        },
+        {
+          "sija": "B3",
+          "X_mm": 7360,
+          "Y_mm": 7880,
+          "SLS_kN": 12.58,
+          "ULS_kN": 18.71
+        }
+      ]
+    }
+  },
+  "modelio_ivestys": {
+    "stogas": {
+      "X_mm": [
+        -80.0,
+        9000.0
+      ],
+      "Y_mm": [
+        0.0,
+        8000.0
+      ],
+      "nuolydis": 0.03,
+      "gegnes_apacia_Y0_mm": 2537.0,
+      "gegnes_GL28h_mm": [
+        60,
+        170
+      ],
+      "gegniu_asys_X_mm": [
+        30.0,
+        630.0,
+        1230.0,
+        1830.0,
+        2430.0,
+        3030.0,
+        3630.0,
+        4230.0,
+        4830.0,
+        5430.0,
+        6030.0,
+        6630.0,
+        7230.0,
+        7830.0,
+        8430.0,
+        8970.0
+      ],
+      "atramu_asys_Y_mm": [
+        140.0,
+        2450.0,
+        5560.0,
+        7880.0
+      ],
+      "OSB3_mm": 22,
+      "EPDM_mm": 1.2,
+      "OSB_siule_mm": 3,
+      "gegniu_skerspjuviai_mm": [
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ],
+        [
+          60.0,
+          170.0
+        ]
+      ]
+    },
+    "sijos": {
+      "eiles": [
+        "B2",
+        "B3"
+      ],
+      "X_mm": [
+        0,
+        9000
+      ],
+      "GL28h_mm": [
+        120,
+        200
+      ],
+      "vientisos": true,
+      "GL28h_pagal_sija_mm": {
+        "B2": [
+          120.0,
+          200.0
+        ],
+        "B3": [
+          120.0,
+          200.0
+        ]
+      },
+      "X_pagal_sija_mm": {
+        "B1": [
+          0.0,
+          9000.0
+        ],
+        "B4": [
+          0.0,
+          9000.0
+        ],
+        "B2": [
+          0.0,
+          9000.0
+        ],
+        "B3": [
+          0.0,
+          9000.0
+        ]
+      }
+    },
+    "siju_atramu_asis_X_mm": {
+      "B1": [
+        140.0,
+        8600.0
+      ],
+      "B4": [
+        140.0,
+        8600.0
+      ],
+      "B2": [
+        140.0,
+        3000.0,
+        4500.0,
+        7360.0,
+        8600.0
+      ],
+      "B3": [
+        140.0,
+        4500.0,
+        7360.0
+      ]
+    },
+    "modelio_parasas": "78edefb2a4cd55474d99c94bba6169909fd619f4a314492c1d3a2dc7744020b8"
+  }
+}

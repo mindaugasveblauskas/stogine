@@ -1,0 +1,171 @@
+{
+  "ivaziavimo_plotis_mm": {
+    "B1": 8340.0,
+    "B4": 8340.0
+  },
+  "gegniu_asys_X_mm": [
+    30,
+    630,
+    1230,
+    1830,
+    2430,
+    3030,
+    3630,
+    4230,
+    4830,
+    5430,
+    6030,
+    6630,
+    7230,
+    7830,
+    8430,
+    8970
+  ],
+  "gegniu_zingsniai_mm": [
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    540
+  ],
+  "stogo_atramu_asys_Y_mm": [
+    140,
+    2450,
+    5560,
+    7880
+  ],
+  "stogo_plotas_projekcijoje_m2": 72.64,
+  "EPDM_plotas_slaitu_be_uzlaidu_m2": 72.673,
+  "stogo_OSB_plotas_projekcijoje_m2": 72.393,
+  "sandeliuko_apdailos_XY_mm": [
+    -71.5,
+    7571.5,
+    5368.5,
+    8071.5
+  ],
+  "tarp_OSB_pavirsiu_mm": [
+    6960,
+    2060
+  ],
+  "angos_plotis_aukstis_mm": [
+    1200,
+    2056
+  ],
+  "virs_duru_angos_iki_B2_apacios_mm": 12.4,
+  "sijos_B2_B3_GL28h_mm": [
+    120,
+    200,
+    9000
+  ],
+  "praejimas_nuo_sandeliuko_apdailos_iki_X9000_mm": 1428.5,
+  "tarp_F11_ir_AC_Y_mm": 920,
+  "tarp_AC_ir_F06_2_Y_mm": 1010,
+  "pastaba": "Tik modelio geometrija. Procentiniai stiprumo ir deformacijų rodikliai neskaičiuoti.",
+  "registras": {
+    "M02 • medinės sijos": {
+      "objektu": 2,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 194.4
+    },
+    "M03 • mediniai statramsčiai": {
+      "objektu": 7,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 300.85
+    },
+    "M03 • plieninės kolonos": {
+      "objektu": 5,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 154.93
+    },
+    "M04 • gegnės": {
+      "objektu": 16,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 587.52
+    },
+    "M04 • krašto tašas": {
+      "objektu": 1,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 48.96
+    },
+    "M04 • pakloto skersiniai": {
+      "objektu": 120,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 91.17
+    },
+    "M04 • stogo OSB/3": {
+      "objektu": 31,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 1035.23
+    },
+    "M05 • EPDM": {
+      "objektu": 1,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": null
+    },
+    "M06 • atramos": {
+      "objektu": 63,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 126.61
+    },
+    "M06 • durų vyriai": {
+      "objektu": 6,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 0.88
+    },
+    "M06 • gegnių kampuočiai": {
+      "objektu": 240,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 22.55
+    },
+    "M06 • tvirtikliai": {
+      "objektu": 29,
+      "tvirtikliu": 4358,
+      "eskizo_mase_kg": 41.4
+    },
+    "M08 • durų apvadai": {
+      "objektu": 3,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": null
+    },
+    "M08 • fasado lentelės": {
+      "objektu": 197,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 366.15
+    },
+    "M08 • lentelių grebėstai": {
+      "objektu": 32,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 59.55
+    },
+    "M08 • priešvėjinė plėvelė": {
+      "objektu": 6,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": null
+    },
+    "M08 • sienos karkasas": {
+      "objektu": 304,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 606.58
+    },
+    "M08 • vidaus OSB/3": {
+      "objektu": 18,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 369.62
+    },
+    "M08 • vėdinimo tašeliai": {
+      "objektu": 43,
+      "tvirtikliu": 0,
+      "eskizo_mase_kg": 45.27
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "modelis": "../Stogine-plienine.blend",
+  "redakcija": "2026-12-16",
+  "busena": "Geometrijos eskizas konstruktoriui su preliminaria vertikaliojo lenkimo patikra. Konstrukcija nepatvirtinta.",
+  "jungciu_geometrija": {
+    "B2_medines_atramos": {
+      "tipas": "U formos plieninė galvutė",
+      "atraminiu_ploksciu_XY_mm": {
+        "F03": [220, 220],
+        "F04": [220, 220],
+        "F05": [220, 220],
+        "F06.1": [240, 240]
+      },
+      "atramines_plokstes_storis_ties_asimi_mm": 20,
+      "sijos_lizdo_plotis_mm": 120,
+      "sijos_sonai_XZ_storis_mm": [150, 115, 5],
+      "statramscio_sonai_XZ_storis_mm": [150, 105, 5],
+      "pastaba": "Eskizo matmenys. Sniego modelyje naudojamos tos pačios atramų ašys. Tvirtikliai scheminiai. Jungčių laikomoji galia ir standumas nenustatyti."
+    },
+    "B2_F06_2": {
+      "tipas": "Suvirinta U formos plieninė galvutė",
+      "atramine_plokste_XY_mm": [176, 156],
+      "atramines_plokstes_storis_ties_asimi_mm": 20,
+      "sijos_lizdo_plotis_mm": 120,
+      "sijos_sonai_XZ_storis_mm": [176, 135, 8],
+      "kiauryminiu_varztu_kiekis": 2,
+      "kiauryminiu_varztu_nominalus_skersmuo_mm": 12,
+      "varztu_asys_X_mm": [8550, 8650],
+      "varztu_aukstis_nuo_sijos_apacios_ties_asimi_mm": 100,
+      "sniego_sankaupos_modelio_vertikali_reakcija_ULS_kN": 18.89,
+      "pastaba": "Preliminari geometrija. Sniego reakcija iš Sniegas.json. Vėjo kėlimo ir šoninės reakcijos bei jungties laikomoji galia nenustatytos."
+    },
+    "B3_F09": {
+      "tipas": "U formos plieninė galvutė",
+      "atramine_plokste_XY_mm": [220, 220],
+      "atramines_plokstes_storis_ties_asimi_mm": 20,
+      "sijos_lizdo_plotis_mm": 120,
+      "sijos_sonai_XZ_storis_mm": [150, 115, 5],
+      "statramscio_sonai_XZ_storis_mm": [150, 105, 5],
+      "pastaba": "Eskizo matmenys. Jungties standumas, laikomoji galia, siūlės ir tvirtikliai dar neparinkti. Sniego modelyje naudojama F09 atramos ašis."
+    }
+  },
+  "kolonos": {
+    "plienas": [
+      "F01",
+      "F02",
+      "F10",
+      "F11",
+      "F06.2"
+    ],
+    "mediena": [
+      "F03",
+      "F04",
+      "F05",
+      "F06.1",
+      "F07",
+      "F08",
+      "F09"
+    ],
+    "RHS_mm": [
+      120,
+      120,
+      4
+    ],
+    "plieno_klases_prielaida": "S355"
+  },
+  "sijos": {
+    "eiles": [
+      "B2",
+      "B3"
+    ],
+    "X_mm": [
+      0,
+      9000
+    ],
+    "GL28h_mm": [
+      120,
+      200
+    ],
+    "vientisos": true
+  },
+  "stogas": {
+    "X_mm": [
+      -80,
+      9000
+    ],
+    "Y_mm": [
+      0,
+      8000
+    ],
+    "nuolydis": 0.03,
+    "gegnes_apacia_Y0_mm": 2537,
+    "gegnes_GL28h_mm": [
+      60,
+      170
+    ],
+    "gegniu_asys_X_mm": [
+      30,
+      630,
+      1230,
+      1830,
+      2430,
+      3030,
+      3630,
+      4230,
+      4830,
+      5430,
+      6030,
+      6630,
+      7230,
+      7830,
+      8430,
+      8970
+    ],
+    "atramu_asys_Y_mm": [
+      140,
+      2450,
+      5560,
+      7880
+    ],
+    "OSB3_mm": 22,
+    "EPDM_mm": 1.2,
+    "OSB_siule_mm": 3
+  },
+  "sienos": {
+    "OSB3_mm": 15,
+    "karkaso_plotis_mm": 45,
+    "statramstuku_didziausias_zingsnis_mm": 600,
+    "plevele_mm": 0.5,
+    "vertikalus_oro_tarpas_mm": 25,
+    "horizontalus_grebestas_mm": 25,
+    "lentele_mm": [
+      21,
+      95,
+      105
+    ],
+    "pleveles_plokstumos_X_mm": [
+      0,
+      7500
+    ],
+    "pleveles_plokstumos_Y_mm": [
+      5440,
+      8000
+    ],
+    "vidaus_OSB_karkaso_plokstumos_X_mm": [
+      250,
+      7240
+    ],
+    "vidaus_OSB_karkaso_plokstumos_Y_mm": [
+      5680,
+      7770
+    ],
+    "durys_XZ_mm": [
+      3150,
+      4350,
+      100,
+      2156
+    ]
+  },
+  "skaiciavimui": {
+    "tankio_prielaidos_kg_m3": {
+      "GL28h": 450,
+      "sienos_mediena": 450,
+      "OSB": 650,
+      "S355": 7850
+    },
+    "EPDM_kliju_pleveles_tvirtinimu_ir_skardu_mase_kg_m2": null,
+    "jungciu_standumas_ir_laikomoji_galia": null,
+    "pastaba": "Naudoti geometrijos kiekius iš Kiekiai.json. Atnaujinti nuolatines apkrovas ir rėmo, jungčių bei pamatų modelius prieš skaičiuojant."
+  },
+  "sniego_patikra": {
+    "sniegas_ant_zemes_kN_m2": 1.6,
+    "scenarijai": [
+      {
+        "id": "tolygus",
+        "pavadinimas": "Tolygus sniegas",
+        "bazine_kN_m2": 1.28,
+        "ties_namu_kN_m2": 1.28,
+        "sankaupos_plotis_m": 0
+      },
+      {
+        "id": "sankaupa",
+        "pavadinimas": "Sankaupa prie namo",
+        "bazine_kN_m2": 1.28,
+        "ties_namu_kN_m2": 5.0,
+        "sankaupos_plotis_m": 5.0
+      }
+    ],
+    "B1_B4_HE260B": {
+      "I_cm4": 14900,
+      "W_cm3": 1150,
+      "kg_m": 93
+    },
+    "siju_atramu_asis_X_mm": {
+      "B1": [
+        140,
+        8600
+      ],
+      "B4": [
+        140,
+        8600
+      ],
+      "B2": [
+        140,
+        3000,
+        4500,
+        7360,
+        8600
+      ],
+      "B3": [
+        140,
+        4500,
+        7360
+      ]
+    },
+    "E_MPa": {
+      "GL28h": 12600,
+      "plienas": 210000
+    },
+    "GL28h_fmk_MPa": 28,
+    "GL28h_kmod": 0.65,
+    "GL28h_gammaM": 1.25,
+    "dangos_ir_priedu_prielaida_kN_m2": 0.05,
+    "gamma_G": 1.35,
+    "gamma_S": 1.5,
+    "poslinkio_didinimas_rodinyje": 20,
+    "HE260B_modelio_skerspjuvio_parasai": {
+      "B1": "93b5bef01e4f18708c6f3422d617f092fe63183488132dc94e203be08032d97b",
+      "B4": "93b5bef01e4f18708c6f3422d617f092fe63183488132dc94e203be08032d97b"
+    }
+  }
+}

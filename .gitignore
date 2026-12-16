@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.blend[0-9]*
+*.FCStd[0-9]*
+*.FCBak
